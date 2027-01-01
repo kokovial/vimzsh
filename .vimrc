@@ -1,6 +1,6 @@
 " File: _vimrc
 " Version: 1
-" Author: Weston Vial
+" Author: Ko Vial
 " Created: 23 November 2013
 " Modified: 5 December 2015
 
